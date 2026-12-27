@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="TestSuite" time="269.959" tests="9" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\User\OneDrive\Desktop\Code_Simplilearn\Java\OrangeHRMSelTestNGPOMProj\target\test-classes;C:\Users\User\OneDrive\Desktop\Code_Simplilearn\Java\OrangeHRMSelTestNGPOMProj\target\classes;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-java\4.44.0\selenium-java-4.44.0.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-api\4.44.0\selenium-api-4.44.0.jar;C:\Users\User\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.44.0\selenium-chrome-driver-4.44.0.jar;C:\Users\User\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.44.0\selenium-chromium-driver-4.44.0.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-json\4.44.0\selenium-json-4.44.0.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.44.0\selenium-manager-4.44.0.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v146\4.44.0\selenium-devtools-v146-4.44.0.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v147\4.44.0\selenium-devtools-v147-4.44.0.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v148\4.44.0\selenium-devtools-v148-4.44.0.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.44.0\selenium-edge-driver-4.44.0.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.44.0\selenium-firefox-driver-4.44.0.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-http\4.44.0\selenium-http-4.44.0.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.44.0\selenium-ie-driver-4.44.0.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.44.0\selenium-remote-driver-4.44.0.jar;C:\Users\User\.m2\repository\com\google\guava\guava\33.6.0-jre\guava-33.6.0-jre.jar;C:\Users\User\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\User\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\User\.m2\repository\com\google\errorprone\error_prone_annotations\2.47.0\error_prone_annotations-2.47.0.jar;C:\Users\User\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-api\1.62.0\opentelemetry-api-1.62.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-context\1.62.0\opentelemetry-context-1.62.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-common\1.62.0\opentelemetry-common-1.62.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.62.0\opentelemetry-exporter-logging-1.62.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.62.0\opentelemetry-sdk-common-1.62.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.62.0\opentelemetry-sdk-extension-autoconfigure-spi-1.62.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.62.0\opentelemetry-sdk-extension-autoconfigure-1.62.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.62.0\opentelemetry-sdk-trace-1.62.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.62.0\opentelemetry-sdk-1.62.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.62.0\opentelemetry-sdk-metrics-1.62.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.62.0\opentelemetry-sdk-logs-1.62.0.jar;C:\Users\User\.m2\repository\net\bytebuddy\byte-buddy\1.18.8-jdk5\byte-buddy-1.18.8-jdk5.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-os\4.44.0\selenium-os-4.44.0.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.44.0\selenium-safari-driver-4.44.0.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-support\4.44.0\selenium-support-4.44.0.jar;C:\Users\User\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\User\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\User\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\User\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\User\.m2\repository\org\apache\logging\log4j\log4j-api\2.3.2\log4j-api-2.3.2.jar;C:\Users\User\.m2\repository\org\apache\logging\log4j\log4j-core\2.3.2\log4j-core-2.3.2.jar;C:\Users\User\.m2\repository\com\github\javafaker\javafaker\1.0.2\javafaker-1.0.2.jar;C:\Users\User\.m2\repository\org\apache\commons\commons-lang3\3.5\commons-lang3-3.5.jar;C:\Users\User\.m2\repository\org\yaml\snakeyaml\1.23\snakeyaml-1.23-android.jar;C:\Users\User\.m2\repository\com\github\mifmif\generex\1.0.2\generex-1.0.2.jar;C:\Users\User\.m2\repository\dk\brics\automaton\automaton\1.11-8\automaton-1.11-8.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="America/Vancouver"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="CA"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21.0.13.0.3\bin"/>
+    <property name="sun.java.command" value="C:\Users\User\AppData\Local\Temp\surefire1111617916752235845\surefirebooter-20261227142348151_3.jar C:\Users\User\AppData\Local\Temp\surefire1111617916752235845 2026-12-27T14-23-47_526-jvmRun1 surefire-20261227142348151_1tmp surefire_0-20261227142348151_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\User\OneDrive\Desktop\Code_Simplilearn\Java\OrangeHRMSelTestNGPOMProj\target\test-classes;C:\Users\User\OneDrive\Desktop\Code_Simplilearn\Java\OrangeHRMSelTestNGPOMProj\target\classes;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-java\4.44.0\selenium-java-4.44.0.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-api\4.44.0\selenium-api-4.44.0.jar;C:\Users\User\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.44.0\selenium-chrome-driver-4.44.0.jar;C:\Users\User\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.44.0\selenium-chromium-driver-4.44.0.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-json\4.44.0\selenium-json-4.44.0.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.44.0\selenium-manager-4.44.0.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v146\4.44.0\selenium-devtools-v146-4.44.0.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v147\4.44.0\selenium-devtools-v147-4.44.0.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v148\4.44.0\selenium-devtools-v148-4.44.0.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.44.0\selenium-edge-driver-4.44.0.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.44.0\selenium-firefox-driver-4.44.0.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-http\4.44.0\selenium-http-4.44.0.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.44.0\selenium-ie-driver-4.44.0.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.44.0\selenium-remote-driver-4.44.0.jar;C:\Users\User\.m2\repository\com\google\guava\guava\33.6.0-jre\guava-33.6.0-jre.jar;C:\Users\User\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\User\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\User\.m2\repository\com\google\errorprone\error_prone_annotations\2.47.0\error_prone_annotations-2.47.0.jar;C:\Users\User\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-api\1.62.0\opentelemetry-api-1.62.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-context\1.62.0\opentelemetry-context-1.62.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-common\1.62.0\opentelemetry-common-1.62.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.62.0\opentelemetry-exporter-logging-1.62.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.62.0\opentelemetry-sdk-common-1.62.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.62.0\opentelemetry-sdk-extension-autoconfigure-spi-1.62.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.62.0\opentelemetry-sdk-extension-autoconfigure-1.62.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.62.0\opentelemetry-sdk-trace-1.62.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.62.0\opentelemetry-sdk-1.62.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.62.0\opentelemetry-sdk-metrics-1.62.0.jar;C:\Users\User\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.62.0\opentelemetry-sdk-logs-1.62.0.jar;C:\Users\User\.m2\repository\net\bytebuddy\byte-buddy\1.18.8-jdk5\byte-buddy-1.18.8-jdk5.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-os\4.44.0\selenium-os-4.44.0.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.44.0\selenium-safari-driver-4.44.0.jar;C:\Users\User\.m2\repository\org\seleniumhq\selenium\selenium-support\4.44.0\selenium-support-4.44.0.jar;C:\Users\User\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\User\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\User\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\User\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\User\.m2\repository\org\apache\logging\log4j\log4j-api\2.3.2\log4j-api-2.3.2.jar;C:\Users\User\.m2\repository\org\apache\logging\log4j\log4j-core\2.3.2\log4j-core-2.3.2.jar;C:\Users\User\.m2\repository\com\github\javafaker\javafaker\1.0.2\javafaker-1.0.2.jar;C:\Users\User\.m2\repository\org\apache\commons\commons-lang3\3.5\commons-lang3-3.5.jar;C:\Users\User\.m2\repository\org\yaml\snakeyaml\1.23\snakeyaml-1.23-android.jar;C:\Users\User\.m2\repository\com\github\mifmif\generex\1.0.2\generex-1.0.2.jar;C:\Users\User\.m2\repository\dk\brics\automaton\automaton\1.11-8\automaton-1.11-8.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\User"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-10-25"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-21.0.13.0.3"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\User\OneDrive\Desktop\Code_Simplilearn\Java\OrangeHRMSelTestNGPOMProj"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\User\AppData\Local\Temp\surefire1111617916752235845\surefirebooter-20261227142348151_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.13.0.3+1-LTS-2"/>
+    <property name="user.name" value="User"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\User\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\User\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.13.0.3"/>
+    <property name="user.dir" value="C:\Users\User\OneDrive\Desktop\Code_Simplilearn\Java\OrangeHRMSelTestNGPOMProj"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-21.0.13.0.3\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Program Files\Java\jdk-21.0.13.0.3\bin;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Program Files\maven\apache-maven-3.10.0\bin;C:\Program Files\nodejs\;usr\local\bin:$PATH;C:\Program Files\Git\cmd;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\180\Tools\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\User\.local\bin;C:\Users\User\AppData\Local\Microsoft\WindowsApps;C:\Users\User\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\User\.dotnet\tools;C:\Users\User\AppData\Roaming\npm;C:\Users\User\AppData\Local\Programs\cursor\resources\app\bin;c:\Users\User\AppData\Local\Programs\Microsoft VS Code\5333c1dd67\resources\app\node_modules.asar.unpacked\@vscode\ripgrep-universal\bin\win32-x64;c:\Users\User\AppData\Local\Programs\Microsoft VS Code\5333c1dd67\resources\app\node_modules.asar.unpacked\@microsoft\copilot-sdk-win32-x64\ripgrep\bin\win32-x64;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.13.0.3+1-LTS-2"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="testCompleteWorkflow" classname="tests.PersonalDetailsPageTest" time="30.755">
+    <system-out><![CDATA[[main] 14:23:50,691 INFO  [PersonalDetailsPageTest] Running PersonalDetailsPageTest.testCompleteWorkflow in chrome
+[main] 14:23:54,961 INFO  [PersonalDetailsPageTest] ========== Test: Complete Workflow ==========
+[main] 14:23:54,961 INFO  [PersonalDetailsPageTest] Step 1: Opening login page
+[main] 14:23:54,968 INFO  [PersonalDetailsPageTest] Opening login page
+[main] 14:24:03,699 INFO  [PersonalDetailsPageTest] Waiting for login form to be displayed
+[main] 14:24:18,759 INFO  [PersonalDetailsPageTest] Login page opened successfully
+[main] 14:24:18,760 INFO  [PersonalDetailsPageTest] Login page displayed
+[main] 14:24:18,760 INFO  [PersonalDetailsPageTest] Step 2: Login with valid credentials
+[main] 14:24:18,760 INFO  [PersonalDetailsPageTest] Attempting to login with username: Admin
+[main] 14:24:20,479 INFO  [PersonalDetailsPageTest] Login credentials submitted
+[main] 14:24:20,490 INFO  [PersonalDetailsPageTest] Verifying Dashboard is displayed
+[main] 14:24:21,257 INFO  [PersonalDetailsPageTest] Step 3: Navigate to Personal Details
+[main] 14:24:21,257 INFO  [PersonalDetailsPageTest] Clicking on My Info link
+[main] 14:24:22,865 INFO  [PersonalDetailsPageTest] My Info link clicked, navigating to Personal Details page
+[main] 14:24:22,873 INFO  [PersonalDetailsPageTest] Verifying Personal Details page is displayed
+[main] 14:24:23,478 INFO  [PersonalDetailsPageTest] Step 4: Enter personal details
+[main] 14:24:23,478 INFO  [PersonalDetailsPageTest] Entering Personal Details with provided data
+[main] 14:24:23,479 INFO  [PersonalDetailsPageTest] First Name: Robert
+[main] 14:24:23,479 INFO  [PersonalDetailsPageTest] Middle Name: James
+[main] 14:24:23,479 INFO  [PersonalDetailsPageTest] Last Name: Johnson
+[main] 14:24:23,479 INFO  [PersonalDetailsPageTest] Entering first name: Robert
+[main] 14:24:25,054 INFO  [PersonalDetailsPageTest] Entering middle name: James
+[main] 14:24:25,346 INFO  [PersonalDetailsPageTest] Entering last name: Johnson
+[main] 14:24:25,641 INFO  [PersonalDetailsPageTest] Getting first name value
+[main] 14:24:25,665 INFO  [PersonalDetailsPageTest] First name value: Robert
+[main] 14:24:25,665 INFO  [PersonalDetailsPageTest] Getting middle name value
+[main] 14:24:25,684 INFO  [PersonalDetailsPageTest] Middle name value: James
+[main] 14:24:25,684 INFO  [PersonalDetailsPageTest] Getting last name value
+[main] 14:24:25,706 INFO  [PersonalDetailsPageTest] Last name value: Johnson
+[main] 14:24:25,707 INFO  [PersonalDetailsPageTest] Complete workflow test PASSED
+]]></system-out>
+    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+Dec 27, 2026 2:23:54 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 27, 2026 2:23:54 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$3
+WARNING: Unable to find version of CDP to use for 159.0.8154.113. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.44.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testEnterPersonalDetailsWithRandomData[David, Christopher, Brown](1)" classname="tests.PersonalDetailsPageTest" time="29.608">
+    <system-out><![CDATA[[main] 14:24:26,531 INFO  [PersonalDetailsPageTest] Browser is closed.
+[main] 14:24:26,547 INFO  [PersonalDetailsPageTest] Running PersonalDetailsPageTest.testEnterPersonalDetailsWithRandomData in chrome
+[main] 14:24:28,176 INFO  [PersonalDetailsPageTest] ========== Test: Enter Personal Details With DataProvider ==========
+[main] 14:24:28,177 INFO  [PersonalDetailsPageTest] Opening login page
+[main] 14:24:34,760 INFO  [PersonalDetailsPageTest] Waiting for login form to be displayed
+[main] 14:24:50,052 INFO  [PersonalDetailsPageTest] Login page opened successfully
+[main] 14:24:50,053 INFO  [PersonalDetailsPageTest] Attempting to login with username: Admin
+[main] 14:24:50,379 INFO  [PersonalDetailsPageTest] Login credentials submitted
+[main] 14:24:50,379 INFO  [PersonalDetailsPageTest] Clicking on My Info link
+[main] 14:24:54,839 INFO  [PersonalDetailsPageTest] My Info link clicked, navigating to Personal Details page
+[main] 14:24:54,840 INFO  [PersonalDetailsPageTest] Entering Personal Details with provided data
+[main] 14:24:54,840 INFO  [PersonalDetailsPageTest] First Name: David
+[main] 14:24:54,840 INFO  [PersonalDetailsPageTest] Middle Name: Christopher
+[main] 14:24:54,840 INFO  [PersonalDetailsPageTest] Last Name: Brown
+[main] 14:24:54,840 INFO  [PersonalDetailsPageTest] Entering first name: David
+[main] 14:24:57,069 INFO  [PersonalDetailsPageTest] Entering middle name: Christopher
+[main] 14:24:57,464 INFO  [PersonalDetailsPageTest] Entering last name: Brown
+[main] 14:24:57,726 INFO  [PersonalDetailsPageTest] Getting first name value
+[main] 14:24:57,756 INFO  [PersonalDetailsPageTest] First name value: David
+[main] 14:24:57,756 INFO  [PersonalDetailsPageTest] Getting last name value
+[main] 14:24:57,780 INFO  [PersonalDetailsPageTest] Last name value: Brown
+[main] 14:24:57,781 INFO  [PersonalDetailsPageTest] Getting middle name value
+[main] 14:24:57,801 INFO  [PersonalDetailsPageTest] Middle name value: Christopher
+[main] 14:24:57,801 INFO  [PersonalDetailsPageTest] DataProvider data entry test PASSED
+]]></system-out>
+    <system-err><![CDATA[Dec 27, 2026 2:24:28 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 27, 2026 2:24:28 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$3
+WARNING: Unable to find version of CDP to use for 159.0.8154.113. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.44.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testPersonalDetailsPageDisplay[Admin, admin123](1)" classname="tests.PersonalDetailsPageTest" time="29.672">
+    <system-out><![CDATA[[main] 14:24:58,815 INFO  [PersonalDetailsPageTest] Browser is closed.
+[main] 14:24:58,818 INFO  [PersonalDetailsPageTest] Running PersonalDetailsPageTest.testPersonalDetailsPageDisplay in chrome
+[main] 14:25:00,489 INFO  [PersonalDetailsPageTest] ========== Test: Personal Details Page Display ==========
+[main] 14:25:00,490 INFO  [PersonalDetailsPageTest] Opening login page
+[main] 14:25:10,169 INFO  [PersonalDetailsPageTest] Waiting for login form to be displayed
+[main] 14:25:25,536 INFO  [PersonalDetailsPageTest] Login page opened successfully
+[main] 14:25:25,536 INFO  [PersonalDetailsPageTest] Attempting to login with username: Admin
+[main] 14:25:25,820 INFO  [PersonalDetailsPageTest] Login credentials submitted
+[main] 14:25:25,820 INFO  [PersonalDetailsPageTest] Clicking on My Info link
+[main] 14:25:29,512 INFO  [PersonalDetailsPageTest] My Info link clicked, navigating to Personal Details page
+[main] 14:25:29,512 INFO  [PersonalDetailsPageTest] Verifying Personal Details page is displayed
+[main] 14:25:30,153 INFO  [PersonalDetailsPageTest] Personal Details page display test PASSED
+]]></system-out>
+    <system-err><![CDATA[Dec 27, 2026 2:25:00 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 27, 2026 2:25:00 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$3
+WARNING: Unable to find version of CDP to use for 159.0.8154.113. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.44.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testEmptyPasswordField" classname="tests.logintests.NegativeLoginTest" time="28.154">
+    <system-out><![CDATA[[main] 14:25:30,803 INFO  [PersonalDetailsPageTest] Browser is closed.
+[main] 14:25:30,809 INFO  [NegativeLoginTest] Running NegativeLoginTest.testEmptyPasswordField in chrome
+[main] 14:25:32,403 INFO  [NegativeLoginTest] ========== Test: Empty Password Field ==========
+[main] 14:25:32,404 INFO  [NegativeLoginTest] Opening login page
+[main] 14:25:39,635 INFO  [NegativeLoginTest] Waiting for login form to be displayed
+[main] 14:25:54,794 INFO  [NegativeLoginTest] Login page opened successfully
+[main] 14:25:54,794 INFO  [NegativeLoginTest] Performing negative login with username: Admin
+[main] 14:25:55,249 INFO  [NegativeLoginTest] Negative login attempt submitted
+[main] 14:25:55,249 INFO  [NegativeLoginTest] Checking if error message is displayed
+[main] 14:26:00,497 DEBUG [NegativeLoginTest] Error message locator not found with timeout
+[main] 14:26:00,532 INFO  [NegativeLoginTest] Error message displayed: true
+[main] 14:26:00,532 INFO  [NegativeLoginTest] Retrieving error message
+[main] 14:26:00,542 DEBUG [NegativeLoginTest] Error retrieving message from errorMessageLocator
+[main] 14:26:00,566 INFO  [NegativeLoginTest] Required field error found: Required
+]]></system-out>
+    <system-err><![CDATA[Dec 27, 2026 2:25:32 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 27, 2026 2:25:32 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$3
+WARNING: Unable to find version of CDP to use for 159.0.8154.113. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.44.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testEmptyUsernameField" classname="tests.logintests.NegativeLoginTest" time="27.101">
+    <system-out><![CDATA[[main] 14:26:01,029 INFO  [NegativeLoginTest] Browser is closed.
+[main] 14:26:01,031 INFO  [NegativeLoginTest] Running NegativeLoginTest.testEmptyUsernameField in chrome
+[main] 14:26:02,776 INFO  [NegativeLoginTest] ========== Test: Empty Username Field ==========
+[main] 14:26:02,778 INFO  [NegativeLoginTest] Opening login page
+[main] 14:26:08,827 INFO  [NegativeLoginTest] Waiting for login form to be displayed
+[main] 14:26:24,231 INFO  [NegativeLoginTest] Login page opened successfully
+[main] 14:26:24,232 INFO  [NegativeLoginTest] Performing negative login with username: 
+[main] 14:26:24,522 INFO  [NegativeLoginTest] Negative login attempt submitted
+[main] 14:26:24,522 INFO  [NegativeLoginTest] Checking if error message is displayed
+[main] 14:26:29,799 DEBUG [NegativeLoginTest] Error message locator not found with timeout
+[main] 14:26:29,838 INFO  [NegativeLoginTest] Error message displayed: true
+[main] 14:26:29,838 INFO  [NegativeLoginTest] Retrieving error message
+[main] 14:26:29,848 DEBUG [NegativeLoginTest] Error retrieving message from errorMessageLocator
+[main] 14:26:29,883 INFO  [NegativeLoginTest] Required field error found: Required
+]]></system-out>
+    <system-err><![CDATA[Dec 27, 2026 2:26:02 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 27, 2026 2:26:02 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$3
+WARNING: Unable to find version of CDP to use for 159.0.8154.113. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.44.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testInvalidCredentials" classname="tests.logintests.NegativeLoginTest" time="23.828">
+    <system-out><![CDATA[[main] 14:26:30,489 INFO  [NegativeLoginTest] Browser is closed.
+[main] 14:26:30,491 INFO  [NegativeLoginTest] Running NegativeLoginTest.testInvalidCredentials in chrome
+[main] 14:26:32,103 INFO  [NegativeLoginTest] ========== Test: Invalid Credentials ==========
+[main] 14:26:32,103 INFO  [NegativeLoginTest] Opening login page
+[main] 14:26:38,328 INFO  [NegativeLoginTest] Waiting for login form to be displayed
+[main] 14:26:53,759 INFO  [NegativeLoginTest] Login page opened successfully
+[main] 14:26:53,759 INFO  [NegativeLoginTest] Performing negative login with username: InvalidUser
+[main] 14:26:55,408 INFO  [NegativeLoginTest] Negative login attempt submitted
+[main] 14:26:55,409 INFO  [NegativeLoginTest] Checking if error message is displayed
+[main] 14:26:55,981 INFO  [NegativeLoginTest] Retrieving error message
+[main] 14:26:56,003 INFO  [NegativeLoginTest] Invalid credentials error found: Invalid credentials
+]]></system-out>
+    <system-err><![CDATA[Dec 27, 2026 2:26:32 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 27, 2026 2:26:32 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$3
+WARNING: Unable to find version of CDP to use for 159.0.8154.113. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.44.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testNegativeLoginScenarios[incorrectUsername, admin123, Invalid credentials](1)" classname="tests.logintests.NegativeLoginTest" time="23.289">
+    <system-out><![CDATA[[main] 14:26:56,575 INFO  [NegativeLoginTest] Browser is closed.
+[main] 14:26:56,577 INFO  [NegativeLoginTest] Running NegativeLoginTest.testNegativeLoginScenarios in chrome
+[main] 14:26:58,462 INFO  [NegativeLoginTest] ========== Test: Negative Login Scenario ==========
+[main] 14:26:58,462 INFO  [NegativeLoginTest] Username: incorrectUsername, Password: admin123
+[main] 14:26:58,462 INFO  [NegativeLoginTest] Opening login page
+[main] 14:27:04,420 INFO  [NegativeLoginTest] Waiting for login form to be displayed
+[main] 14:27:19,858 INFO  [NegativeLoginTest] Login page opened successfully
+[main] 14:27:19,858 INFO  [NegativeLoginTest] Performing negative login with username: incorrectUsername
+[main] 14:27:21,172 INFO  [NegativeLoginTest] Negative login attempt submitted
+[main] 14:27:21,172 INFO  [NegativeLoginTest] Checking if error message is displayed
+[main] 14:27:21,725 INFO  [NegativeLoginTest] Retrieving error message
+[main] 14:27:21,755 INFO  [NegativeLoginTest] Invalid credentials error found: Invalid credentials
+]]></system-out>
+    <system-err><![CDATA[Dec 27, 2026 2:26:58 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 27, 2026 2:26:58 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$3
+WARNING: Unable to find version of CDP to use for 159.0.8154.113. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.44.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testNegativeLoginScenarios[Admin, incorrectPassword, Invalid credentials](2)" classname="tests.logintests.NegativeLoginTest" time="24.375">
+    <system-out><![CDATA[[main] 14:27:22,335 INFO  [NegativeLoginTest] Browser is closed.
+[main] 14:27:22,336 INFO  [NegativeLoginTest] Running NegativeLoginTest.testNegativeLoginScenarios in chrome
+[main] 14:27:24,485 INFO  [NegativeLoginTest] ========== Test: Negative Login Scenario ==========
+[main] 14:27:24,485 INFO  [NegativeLoginTest] Username: Admin, Password: incorrectPassword
+[main] 14:27:24,486 INFO  [NegativeLoginTest] Opening login page
+[main] 14:27:31,362 INFO  [NegativeLoginTest] Waiting for login form to be displayed
+[main] 14:27:46,627 INFO  [NegativeLoginTest] Login page opened successfully
+[main] 14:27:46,627 INFO  [NegativeLoginTest] Performing negative login with username: Admin
+[main] 14:27:48,282 INFO  [NegativeLoginTest] Negative login attempt submitted
+[main] 14:27:48,282 INFO  [NegativeLoginTest] Checking if error message is displayed
+[main] 14:27:48,831 INFO  [NegativeLoginTest] Retrieving error message
+[main] 14:27:48,859 INFO  [NegativeLoginTest] Invalid credentials error found: Invalid credentials
+]]></system-out>
+    <system-err><![CDATA[Dec 27, 2026 2:27:24 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 27, 2026 2:27:24 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$3
+WARNING: Unable to find version of CDP to use for 159.0.8154.113. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.44.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="testNegativeLoginScenarios[, , required](3)" classname="tests.logintests.NegativeLoginTest" time="26.998">
+    <system-out><![CDATA[[main] 14:27:49,500 INFO  [NegativeLoginTest] Browser is closed.
+[main] 14:27:49,501 INFO  [NegativeLoginTest] Running NegativeLoginTest.testNegativeLoginScenarios in chrome
+[main] 14:27:51,070 INFO  [NegativeLoginTest] ========== Test: Negative Login Scenario ==========
+[main] 14:27:51,070 INFO  [NegativeLoginTest] Username: , Password: 
+[main] 14:27:51,070 INFO  [NegativeLoginTest] Opening login page
+[main] 14:27:57,150 INFO  [NegativeLoginTest] Waiting for login form to be displayed
+[main] 14:28:12,429 INFO  [NegativeLoginTest] Login page opened successfully
+[main] 14:28:12,429 INFO  [NegativeLoginTest] Performing negative login with username: 
+[main] 14:28:12,694 INFO  [NegativeLoginTest] Negative login attempt submitted
+[main] 14:28:12,694 INFO  [NegativeLoginTest] Checking if error message is displayed
+[main] 14:28:18,022 DEBUG [NegativeLoginTest] Error message locator not found with timeout
+[main] 14:28:18,051 INFO  [NegativeLoginTest] Error message displayed: true
+[main] 14:28:18,051 INFO  [NegativeLoginTest] Retrieving error message
+[main] 14:28:18,060 DEBUG [NegativeLoginTest] Error retrieving message from errorMessageLocator
+[main] 14:28:18,081 INFO  [NegativeLoginTest] Required field error found: Required
+]]></system-out>
+    <system-err><![CDATA[Dec 27, 2026 2:27:51 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 27, 2026 2:27:51 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$3
+WARNING: Unable to find version of CDP to use for 159.0.8154.113. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.44.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+</testsuite>

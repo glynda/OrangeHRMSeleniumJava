@@ -1,0 +1,5 @@
+pages\DashboardPage.class
+pages\BasePage.class
+utils\Constants.class
+pages\LoginPage.class
+pages\PersonalDetailsPage.class

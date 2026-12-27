@@ -1,0 +1,7 @@
+base\BaseTest.class
+tests\logintests\PositiveLoginTest.class
+utils\Constants.class
+utils\DataProviderStorage.class
+tests\DashboardPageTest.class
+tests\logintests\NegativeLoginTest.class
+tests\PersonalDetailsPageTest.class
