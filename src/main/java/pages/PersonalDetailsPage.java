@@ -30,36 +30,21 @@ public class PersonalDetailsPage extends BasePage {
 	public PersonalDetailsPage enterFirstName(String firstName) {
 		log.info("Entering first name: " + firstName);
 		waitForInvisibilityOfElement(formLoader);
-		wait.until(ExpectedConditions.elementToBeClickable(firstname));
-		WebElement firstNameElement = find(firstname);
-		firstNameElement.click();
-		firstNameElement.sendKeys(Keys.chord(Keys.CONTROL, "a"));
-		firstNameElement.sendKeys(Keys.DELETE);
-		find(firstname).sendKeys(firstName);
+		clearAndType(firstname, firstName);
 		return this;
 	}
 
 	public PersonalDetailsPage enterMiddleName(String middleName) {
 		log.info("Entering middle name: " + middleName);
 		waitForInvisibilityOfElement(formLoader);
-		wait.until(ExpectedConditions.elementToBeClickable(middlename));
-		WebElement middleNameElement = find(middlename);
-		middleNameElement.click();
-		middleNameElement.sendKeys(Keys.chord(Keys.CONTROL, "a"));
-		middleNameElement.sendKeys(Keys.DELETE);
-		find(middlename).sendKeys(middleName);
+		clearAndType(middlename, middleName);
 		return this;
 	}
 
 	public PersonalDetailsPage enterLastName(String lastName) {
 		log.info("Entering last name: " + lastName);
 		waitForInvisibilityOfElement(formLoader);
-		wait.until(ExpectedConditions.elementToBeClickable(lastname));
-		WebElement lastNameElement = find(lastname);
-		lastNameElement.click();
-		lastNameElement.sendKeys(Keys.chord(Keys.CONTROL, "a"));
-		lastNameElement.sendKeys(Keys.DELETE);
-		find(lastname).sendKeys(lastName);
+		clearAndType(lastname, lastName);
 		return this;
 	}
 

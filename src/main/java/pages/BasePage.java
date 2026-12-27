@@ -44,6 +44,27 @@ public class BasePage {
             wait.until(ExpectedConditions.visibilityOfElementLocated(locator)).sendKeys(text);
         }
 
+        protected void clearAndType(By locator, String text) {
+            WebElement element = wait.until(ExpectedConditions.elementToBeClickable(locator));
+            try {
+                element.click();
+                element.sendKeys(Keys.chord(Keys.CONTROL, "a"));
+                element.sendKeys(Keys.DELETE);
+                element.sendKeys(text);
+            } catch (ElementClickInterceptedException e) {
+                JavascriptExecutor jsExecutor = (JavascriptExecutor) driver;
+                jsExecutor.executeScript(
+                        "const element = arguments[0];"
+                                + "const value = arguments[1];"
+                                + "const valueSetter = Object.getOwnPropertyDescriptor(element.constructor.prototype, 'value')?.set;"
+                                + "valueSetter ? valueSetter.call(element, value) : element.value = value;"
+                                + "element.dispatchEvent(new Event('input', { bubbles: true }));"
+                                + "element.dispatchEvent(new Event('change', { bubbles: true }));",
+                        element,
+                        text);
+            }
+        }
+
 
         protected WebElement waitForElement(By locator) {
             return wait.until(ExpectedConditions.visibilityOfElementLocated(locator));
