@@ -1,116 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="9" passed="9" failed="0" skipped="0">
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-27T15:01:59 PDT" name="RegressionSuite_OrangeHRM" finished-at="2026-12-27T15:06:32 PDT" duration-ms="273173">
+  <suite started-at="2026-12-28T12:18:39 PDT" name="RegressionSuite_OrangeHRM" finished-at="2026-12-28T12:22:41 PDT" duration-ms="242033">
     <groups>
     </groups>
-    <test started-at="2026-12-27T15:01:59 PDT" name="regression_test" finished-at="2026-12-27T15:06:32 PDT" duration-ms="273173">
-      <class name="tests.PersonalDetailsPageTest">
-        <test-method is-config="true" signature="openBrowser(java.lang.reflect.Method,java.lang.String)[pri:0, instance:tests.PersonalDetailsPageTest@6356695f]" started-at="2026-12-27T15:01:59 PDT" name="openBrowser" finished-at="2026-12-27T15:02:02 PDT" duration-ms="3409" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[public void tests.PersonalDetailsPageTest.testCompleteWorkflow()]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- openBrowser -->
-        <test-method signature="testCompleteWorkflow()[pri:0, instance:tests.PersonalDetailsPageTest@6356695f]" started-at="2026-12-27T15:02:02 PDT" name="testCompleteWorkflow" finished-at="2026-12-27T15:02:34 PDT" duration-ms="32118" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- testCompleteWorkflow -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.PersonalDetailsPageTest@6356695f]" started-at="2026-12-27T15:02:34 PDT" name="tearDown" finished-at="2026-12-27T15:02:35 PDT" duration-ms="855" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="openBrowser(java.lang.reflect.Method,java.lang.String)[pri:0, instance:tests.PersonalDetailsPageTest@6356695f]" started-at="2026-12-27T15:02:35 PDT" name="openBrowser" finished-at="2026-12-27T15:02:37 PDT" duration-ms="1477" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[public void tests.PersonalDetailsPageTest.testEnterPersonalDetailsWithRandomData(java.lang.String,java.lang.String,java.lang.String)]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- openBrowser -->
-        <test-method signature="testEnterPersonalDetailsWithRandomData(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.PersonalDetailsPageTest@6356695f]" started-at="2026-12-27T15:02:37 PDT" name="testEnterPersonalDetailsWithRandomData" data-provider="personalDetailsData" finished-at="2026-12-27T15:03:10 PDT" duration-ms="33376" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[David]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[Christopher]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[Brown]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- testEnterPersonalDetailsWithRandomData -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.PersonalDetailsPageTest@6356695f]" started-at="2026-12-27T15:03:10 PDT" name="tearDown" finished-at="2026-12-27T15:03:11 PDT" duration-ms="398" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="openBrowser(java.lang.reflect.Method,java.lang.String)[pri:0, instance:tests.PersonalDetailsPageTest@6356695f]" started-at="2026-12-27T15:03:11 PDT" name="openBrowser" finished-at="2026-12-27T15:03:12 PDT" duration-ms="1649" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[public void tests.PersonalDetailsPageTest.testPersonalDetailsPageDisplay(java.lang.String,java.lang.String)]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[chrome]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- openBrowser -->
-        <test-method signature="testPersonalDetailsPageDisplay(java.lang.String,java.lang.String)[pri:0, instance:tests.PersonalDetailsPageTest@6356695f]" started-at="2026-12-27T15:03:12 PDT" name="testPersonalDetailsPageDisplay" data-provider="externalLoginData" finished-at="2026-12-27T15:03:39 PDT" duration-ms="26612" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[Admin]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[admin123]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- testPersonalDetailsPageDisplay -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.PersonalDetailsPageTest@6356695f]" started-at="2026-12-27T15:03:39 PDT" name="tearDown" finished-at="2026-12-27T15:03:39 PDT" duration-ms="425" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- tests.PersonalDetailsPageTest -->
+    <test started-at="2026-12-28T12:18:39 PDT" name="regression_test" finished-at="2026-12-28T12:22:41 PDT" duration-ms="242033">
       <class name="tests.logintests.NegativeLoginTest">
-        <test-method is-config="true" signature="openBrowser(java.lang.reflect.Method,java.lang.String)[pri:0, instance:tests.logintests.NegativeLoginTest@49ec71f8]" started-at="2026-12-27T15:03:39 PDT" name="openBrowser" finished-at="2026-12-27T15:03:41 PDT" duration-ms="1533" status="PASS">
+        <test-method is-config="true" signature="openBrowser(java.lang.reflect.Method,java.lang.String)[pri:0, instance:tests.logintests.NegativeLoginTest@2e005c4b]" started-at="2026-12-28T12:18:39 PDT" name="openBrowser" finished-at="2026-12-28T12:18:44 PDT" duration-ms="5553" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -126,15 +23,22 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- openBrowser -->
-        <test-method signature="testEmptyPasswordField()[pri:0, instance:tests.logintests.NegativeLoginTest@49ec71f8]" started-at="2026-12-27T15:03:41 PDT" name="testEmptyPasswordField" finished-at="2026-12-27T15:04:10 PDT" duration-ms="29185" status="PASS">
+        <test-method signature="testEmptyPasswordField()[pri:0, instance:tests.logintests.NegativeLoginTest@2e005c4b]" started-at="2026-12-28T12:18:44 PDT" name="testEmptyPasswordField" finished-at="2026-12-28T12:20:08 PDT" duration-ms="83202" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testEmptyPasswordField -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.logintests.NegativeLoginTest@49ec71f8]" started-at="2026-12-27T15:04:10 PDT" name="tearDown" finished-at="2026-12-27T15:04:10 PDT" duration-ms="458" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.logintests.NegativeLoginTest@2e005c4b]" started-at="2026-12-28T12:20:08 PDT" name="tearDown" finished-at="2026-12-28T12:20:08 PDT" duration-ms="732" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testEmptyPasswordField status=SUCCESS method=NegativeLoginTest.testEmptyPasswordField()[pri:0, instance:tests.logintests.NegativeLoginTest@2e005c4b] output={null}]]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="openBrowser(java.lang.reflect.Method,java.lang.String)[pri:0, instance:tests.logintests.NegativeLoginTest@49ec71f8]" started-at="2026-12-27T15:04:10 PDT" name="openBrowser" finished-at="2026-12-27T15:04:12 PDT" duration-ms="1689" status="PASS">
+        <test-method is-config="true" signature="openBrowser(java.lang.reflect.Method,java.lang.String)[pri:0, instance:tests.logintests.NegativeLoginTest@2e005c4b]" started-at="2026-12-28T12:20:08 PDT" name="openBrowser" finished-at="2026-12-28T12:20:12 PDT" duration-ms="3233" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -150,15 +54,22 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- openBrowser -->
-        <test-method signature="testEmptyUsernameField()[pri:0, instance:tests.logintests.NegativeLoginTest@49ec71f8]" started-at="2026-12-27T15:04:12 PDT" name="testEmptyUsernameField" finished-at="2026-12-27T15:04:41 PDT" duration-ms="28461" status="PASS">
+        <test-method signature="testEmptyUsernameField()[pri:0, instance:tests.logintests.NegativeLoginTest@2e005c4b]" started-at="2026-12-28T12:20:12 PDT" name="testEmptyUsernameField" finished-at="2026-12-28T12:20:42 PDT" duration-ms="30915" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testEmptyUsernameField -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.logintests.NegativeLoginTest@49ec71f8]" started-at="2026-12-27T15:04:41 PDT" name="tearDown" finished-at="2026-12-27T15:04:41 PDT" duration-ms="601" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.logintests.NegativeLoginTest@2e005c4b]" started-at="2026-12-28T12:20:42 PDT" name="tearDown" finished-at="2026-12-28T12:20:43 PDT" duration-ms="764" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testEmptyUsernameField status=SUCCESS method=NegativeLoginTest.testEmptyUsernameField()[pri:0, instance:tests.logintests.NegativeLoginTest@2e005c4b] output={null}]]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="openBrowser(java.lang.reflect.Method,java.lang.String)[pri:0, instance:tests.logintests.NegativeLoginTest@49ec71f8]" started-at="2026-12-27T15:04:41 PDT" name="openBrowser" finished-at="2026-12-27T15:04:42 PDT" duration-ms="1195" status="PASS">
+        <test-method is-config="true" signature="openBrowser(java.lang.reflect.Method,java.lang.String)[pri:0, instance:tests.logintests.NegativeLoginTest@2e005c4b]" started-at="2026-12-28T12:20:43 PDT" name="openBrowser" finished-at="2026-12-28T12:20:46 PDT" duration-ms="2421" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -174,15 +85,22 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- openBrowser -->
-        <test-method signature="testInvalidCredentials()[pri:0, instance:tests.logintests.NegativeLoginTest@49ec71f8]" started-at="2026-12-27T15:04:42 PDT" name="testInvalidCredentials" finished-at="2026-12-27T15:05:08 PDT" duration-ms="25625" status="PASS">
+        <test-method signature="testInvalidCredentials()[pri:0, instance:tests.logintests.NegativeLoginTest@2e005c4b]" started-at="2026-12-28T12:20:46 PDT" name="testInvalidCredentials" finished-at="2026-12-28T12:21:11 PDT" duration-ms="25320" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testInvalidCredentials -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.logintests.NegativeLoginTest@49ec71f8]" started-at="2026-12-27T15:05:08 PDT" name="tearDown" finished-at="2026-12-27T15:05:09 PDT" duration-ms="558" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.logintests.NegativeLoginTest@2e005c4b]" started-at="2026-12-28T12:21:11 PDT" name="tearDown" finished-at="2026-12-28T12:21:12 PDT" duration-ms="1325" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testInvalidCredentials status=SUCCESS method=NegativeLoginTest.testInvalidCredentials()[pri:0, instance:tests.logintests.NegativeLoginTest@2e005c4b] output={null}]]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="openBrowser(java.lang.reflect.Method,java.lang.String)[pri:0, instance:tests.logintests.NegativeLoginTest@49ec71f8]" started-at="2026-12-27T15:05:09 PDT" name="openBrowser" finished-at="2026-12-27T15:05:10 PDT" duration-ms="1412" status="PASS">
+        <test-method is-config="true" signature="openBrowser(java.lang.reflect.Method,java.lang.String)[pri:0, instance:tests.logintests.NegativeLoginTest@2e005c4b]" started-at="2026-12-28T12:21:12 PDT" name="openBrowser" finished-at="2026-12-28T12:21:14 PDT" duration-ms="1818" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -198,7 +116,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- openBrowser -->
-        <test-method signature="testNegativeLoginScenarios(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.logintests.NegativeLoginTest@49ec71f8]" started-at="2026-12-27T15:05:10 PDT" name="testNegativeLoginScenarios" data-provider="negativeLoginData" finished-at="2026-12-27T15:05:36 PDT" duration-ms="25976" status="PASS">
+        <test-method signature="testNegativeLoginScenarios(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.logintests.NegativeLoginTest@2e005c4b]" started-at="2026-12-28T12:21:14 PDT" name="testNegativeLoginScenarios" data-provider="negativeLoginData" finished-at="2026-12-28T12:21:38 PDT" duration-ms="24063" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -219,11 +137,18 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testNegativeLoginScenarios -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.logintests.NegativeLoginTest@49ec71f8]" started-at="2026-12-27T15:05:36 PDT" name="tearDown" finished-at="2026-12-27T15:05:36 PDT" duration-ms="316" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.logintests.NegativeLoginTest@2e005c4b]" started-at="2026-12-28T12:21:38 PDT" name="tearDown" finished-at="2026-12-28T12:21:39 PDT" duration-ms="1092" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testNegativeLoginScenarios status=SUCCESS method=NegativeLoginTest.testNegativeLoginScenarios(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.logintests.NegativeLoginTest@2e005c4b] output={null}]]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="openBrowser(java.lang.reflect.Method,java.lang.String)[pri:0, instance:tests.logintests.NegativeLoginTest@49ec71f8]" started-at="2026-12-27T15:05:36 PDT" name="openBrowser" finished-at="2026-12-27T15:05:38 PDT" duration-ms="1375" status="PASS">
+        <test-method is-config="true" signature="openBrowser(java.lang.reflect.Method,java.lang.String)[pri:0, instance:tests.logintests.NegativeLoginTest@2e005c4b]" started-at="2026-12-28T12:21:39 PDT" name="openBrowser" finished-at="2026-12-28T12:21:41 PDT" duration-ms="2183" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -239,7 +164,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- openBrowser -->
-        <test-method signature="testNegativeLoginScenarios(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.logintests.NegativeLoginTest@49ec71f8]" started-at="2026-12-27T15:05:38 PDT" name="testNegativeLoginScenarios" data-provider="negativeLoginData" finished-at="2026-12-27T15:06:01 PDT" duration-ms="23242" status="PASS">
+        <test-method signature="testNegativeLoginScenarios(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.logintests.NegativeLoginTest@2e005c4b]" started-at="2026-12-28T12:21:41 PDT" name="testNegativeLoginScenarios" data-provider="negativeLoginData" finished-at="2026-12-28T12:22:08 PDT" duration-ms="26230" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -260,11 +185,18 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testNegativeLoginScenarios -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.logintests.NegativeLoginTest@49ec71f8]" started-at="2026-12-27T15:06:01 PDT" name="tearDown" finished-at="2026-12-27T15:06:01 PDT" duration-ms="495" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.logintests.NegativeLoginTest@2e005c4b]" started-at="2026-12-28T12:22:08 PDT" name="tearDown" finished-at="2026-12-28T12:22:08 PDT" duration-ms="682" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testNegativeLoginScenarios status=SUCCESS method=NegativeLoginTest.testNegativeLoginScenarios(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.logintests.NegativeLoginTest@2e005c4b] output={null}]]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="openBrowser(java.lang.reflect.Method,java.lang.String)[pri:0, instance:tests.logintests.NegativeLoginTest@49ec71f8]" started-at="2026-12-27T15:06:01 PDT" name="openBrowser" finished-at="2026-12-27T15:06:03 PDT" duration-ms="1255" status="PASS">
+        <test-method is-config="true" signature="openBrowser(java.lang.reflect.Method,java.lang.String)[pri:0, instance:tests.logintests.NegativeLoginTest@2e005c4b]" started-at="2026-12-28T12:22:08 PDT" name="openBrowser" finished-at="2026-12-28T12:22:11 PDT" duration-ms="2611" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -280,7 +212,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- openBrowser -->
-        <test-method signature="testNegativeLoginScenarios(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.logintests.NegativeLoginTest@49ec71f8]" started-at="2026-12-27T15:06:03 PDT" name="testNegativeLoginScenarios" data-provider="negativeLoginData" finished-at="2026-12-27T15:06:32 PDT" duration-ms="28911" status="PASS">
+        <test-method signature="testNegativeLoginScenarios(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.logintests.NegativeLoginTest@2e005c4b]" started-at="2026-12-28T12:22:11 PDT" name="testNegativeLoginScenarios" data-provider="negativeLoginData" finished-at="2026-12-28T12:22:38 PDT" duration-ms="27338" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -301,7 +233,14 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testNegativeLoginScenarios -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.logintests.NegativeLoginTest@49ec71f8]" started-at="2026-12-27T15:06:32 PDT" name="tearDown" finished-at="2026-12-27T15:06:32 PDT" duration-ms="460" status="PASS">
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.logintests.NegativeLoginTest@2e005c4b]" started-at="2026-12-28T12:22:38 PDT" name="tearDown" finished-at="2026-12-28T12:22:41 PDT" duration-ms="2402" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testNegativeLoginScenarios status=SUCCESS method=NegativeLoginTest.testNegativeLoginScenarios(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.logintests.NegativeLoginTest@2e005c4b] output={null}]]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->

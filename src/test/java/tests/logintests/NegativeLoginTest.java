@@ -21,7 +21,7 @@ public class NegativeLoginTest extends BaseTest {
         Assert.assertTrue(loginPage.isErrorMessageDisplayed(), 
             "Error message should be displayed for invalid/empty credentials");
         String actualErrorMessage = loginPage.getErrorMessage();
-        Assert.assertTrue(actualErrorMessage.toLowerCase().contains(expectedError.toLowerCase()), 
+        Assert.assertTrue(actualErrorMessage.toLowerCase().trim().contains(expectedError.toLowerCase()), 
             "Error message should match the expected error. Expected: " + expectedError + ", Actual: " + actualErrorMessage);
       
     }
@@ -38,7 +38,7 @@ public class NegativeLoginTest extends BaseTest {
         Assert.assertTrue(loginPage.isErrorMessageDisplayed(), 
             "Error should be displayed for empty username");
          String errorMessage = loginPage.getErrorMessage();
-        Assert.assertTrue(errorMessage.toLowerCase().contains("required"), 
+        Assert.assertTrue(errorMessage.trim().equalsIgnoreCase("required"), 
             "Error message should indicate that the username is required");
       
     }
@@ -55,7 +55,7 @@ public class NegativeLoginTest extends BaseTest {
         Assert.assertTrue(loginPage.isErrorMessageDisplayed(), 
             "Error should be displayed for empty password");
         String errorMessage = loginPage.getErrorMessage();
-        Assert.assertTrue(errorMessage.toLowerCase().contains("required"), 
+        Assert.assertTrue(errorMessage.trim().equalsIgnoreCase("required"), 
             "Error message should indicate that the password is required");
        
     }

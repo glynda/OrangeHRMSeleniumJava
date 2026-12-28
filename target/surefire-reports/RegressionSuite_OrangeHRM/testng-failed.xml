@@ -4,13 +4,15 @@
   <test thread-count="5" name="regression_test(failed)" verbose="0">
     <parameter name="browser" value="chrome"/>
     <classes>
-      <class name="tests.PersonalDetailsPageTest">
+      <class name="tests.logintests.NegativeLoginTest">
         <methods>
           <include name="tearDown"/>
+          <include name="testEmptyUsernameField"/>
           <include name="openBrowser"/>
-          <include name="testEnterPersonalDetailsWithRandomData" invocation-numbers="0"/>
+          <include name="testInvalidCredentials"/>
+          <include name="testNegativeLoginScenarios" invocation-numbers="0 1 2"/>
         </methods>
-      </class> <!-- tests.PersonalDetailsPageTest -->
+      </class> <!-- tests.logintests.NegativeLoginTest -->
     </classes>
   </test> <!-- regression_test(failed) -->
 </suite> <!-- Failed suite [RegressionSuite_OrangeHRM] -->
